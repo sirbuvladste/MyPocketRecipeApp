@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <!-- Exclude encrypted prefs and DataStore from cloud backup
+         so sensitive data is never included in a backup. -->
+    <exclude domain="sharedpref" path="secure_prefs.xml"/>
+    <exclude domain="database" path="."/>
+</full-backup-content>

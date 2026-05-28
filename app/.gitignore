@@ -1,0 +1,3 @@
+# Build output is covered by the root .gitignore (**/build/).
+# This file is kept so the app/ module is recognised by git
+# even if it has no other tracked files at this level.

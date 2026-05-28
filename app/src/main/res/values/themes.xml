@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base window theme applied before Compose takes over.
+         NoActionBar so the Compose scaffold controls the full window. -->
+    <style name="Theme.MyPocketRecipe" parent="android:Theme.Material.Light.NoActionBar" />
+</resources>
